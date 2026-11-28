@@ -55,27 +55,6 @@
       "from": "C",
       "to": "B",
       "at": "2026-11-25T01:21:26.028Z"
-    },
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "3",
-      "to": "4",
-      "at": "2026-11-21T22:08:40.519Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "STR",
-      "from": "E",
-      "to": "D",
-      "at": "2026-11-21T22:08:40.519Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "polyglot",
-      "from": "1",
-      "to": "2",
-      "at": "2026-11-21T22:08:40.519Z"
     }
   ],
   "achievements": [
@@ -187,12 +166,12 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 39
+      "value": 41
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 1
+      "value": 2
     },
     {
       "id": "escape-artist",
@@ -207,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-28",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-27",
         "cleared": 1,
@@ -451,8 +435,9 @@
     "perfectDays": 3,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 39,
+    "questsDone": 41,
     "bosses": [
+      "2026-11-23",
       "2026-10-26"
     ],
     "escapes": 5,
@@ -465,5 +450,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-11-28T00:28:56.374Z"
+  "syncedAt": "2026-11-28T22:43:33.430Z"
 }
