@@ -2,7 +2,7 @@
   "login": "truong311203-arch",
   "level": 4,
   "overall": "B",
-  "overallPercentile": 0.7874932633648568,
+  "overallPercentile": 0.7877014469736858,
   "layout": "default",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 72,
-      "rank": "D",
-      "percentile": 0.5998578142364807
+      "value": 73,
+      "rank": "C",
+      "percentile": 0.6031990327501872
     },
     {
       "code": "AGI",
@@ -51,6 +51,13 @@
   "events": [
     {
       "kind": "stat",
+      "subject": "STR",
+      "from": "D",
+      "to": "C",
+      "at": "2026-12-01T07:40:16.287Z"
+    },
+    {
+      "kind": "stat",
       "subject": "VIT",
       "from": "C",
       "to": "B",
@@ -76,7 +83,7 @@
     {
       "id": "relentless",
       "tier": 0,
-      "value": 72
+      "value": 73
     },
     {
       "id": "unbroken",
@@ -96,7 +103,7 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 26
+      "value": 25
     },
     {
       "id": "gate-opener",
@@ -151,7 +158,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 68
+      "value": 69
     },
     {
       "id": "daily-grinder",
@@ -166,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 42
+      "value": 44
     },
     {
       "id": "boss-slayer",
@@ -186,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 1,
@@ -440,7 +452,7 @@
     "perfectDays": 3,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 42,
+    "questsDone": 44,
     "bosses": [
       "2026-11-23",
       "2026-10-26"
@@ -455,5 +467,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-11-29T23:03:50.875Z"
+  "syncedAt": "2026-12-01T07:40:16.287Z"
 }
