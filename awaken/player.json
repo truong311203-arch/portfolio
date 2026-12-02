@@ -55,13 +55,6 @@
       "from": "D",
       "to": "C",
       "at": "2026-12-01T07:40:16.287Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "C",
-      "to": "B",
-      "at": "2026-11-25T01:21:26.028Z"
     }
   ],
   "achievements": [
@@ -163,7 +156,7 @@
     {
       "id": "daily-grinder",
       "tier": 0,
-      "value": 3
+      "value": 4
     },
     {
       "id": "perfect-week",
@@ -173,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 44
+      "value": 47
     },
     {
       "id": "boss-slayer",
@@ -193,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-01",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-11-30",
         "cleared": 2,
@@ -449,10 +447,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 3,
-    "run": 0,
+    "perfectDays": 4,
+    "run": 1,
     "bestRun": 2,
-    "questsDone": 44,
+    "questsDone": 47,
     "bosses": [
       "2026-11-23",
       "2026-10-26"
@@ -467,5 +465,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-12-01T07:40:16.287Z"
+  "syncedAt": "2026-12-02T14:24:30.797Z"
 }
