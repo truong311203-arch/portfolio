@@ -48,15 +48,7 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [
-    {
-      "kind": "stat",
-      "subject": "STR",
-      "from": "D",
-      "to": "C",
-      "at": "2026-12-01T07:40:16.287Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -186,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-08",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-07",
         "cleared": 0,
@@ -490,5 +487,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-12-08T05:38:25.791Z"
+  "syncedAt": "2026-12-09T02:29:58.292Z"
 }
